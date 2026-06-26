@@ -1,0 +1,203 @@
+/* Pengaturan Global */
+html {
+  scroll-behavior: smooth; /* Scroll halus saat navigasi diklik */
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  padding: 10px;
+  background: #f1f1f1;
+  margin: 0;
+  color: #333;
+}
+
+h1, h2, h3 {
+  font-family: 'Montserrat', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Header dengan Gradasi */
+.header {
+  padding: 40px;
+  text-align: center;
+  background: linear-gradient(135deg, #000000, #4b0082);
+  color: white;
+  border-radius: 8px 8px 0 0;
+}
+
+.header h1 {
+  font-size: 50px;
+  color: yellow; /* Sesuai contoh modul */
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+/* Navigasi Sticky */
+.topnav {
+  overflow: hidden;
+  background-color: #333;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+/* Layout Kolom (Floating) */
+.leftcolumn { float: left; width: 25%; }
+.middlecolumn { float: left; width: 50%; padding: 0 15px; }
+.rightcolumn { float: left; width: 25%; }
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Kartu Konten */
+.card {
+  background-color: white;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* Progress Bar */
+.progress-bg {
+  background-color: #ddd;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.progress-fill {
+  color: white;
+  padding: 5px 10px;
+  text-align: right;
+  font-size: 11px;
+  border-radius: 12px;
+}
+
+/* Gaya Formulir (Poin 6) */
+.kotak {
+  border: 4px dashed purple; /* Modifikasi border sesuai poin 1.3 */
+  padding: 20px;
+  margin-top: 15px;
+  background-color: #fcfcfc;
+  border-radius: 10px;
+}
+
+.form-group { margin-bottom: 15px; }
+.form-group label { display: block; font-weight: bold; margin-bottom: 5px; }
+
+input[type=text], input[type=email], select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: inherit;
+}
+
+.btn-group { margin-top: 20px; }
+.btn-submit { background: #27ae60; color: white; border: none; padding: 12px 20px; cursor: pointer; border-radius: 5px; font-weight: bold; }
+.btn-reset { background: #e74c3c; color: white; border: none; padding: 12px 20px; cursor: pointer; border-radius: 5px; margin-left: 10px; font-weight: bold; }
+
+/* Galeri Foto */
+div.gallery {
+  border: 1px solid #ddd;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+div.gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: 0.5s;
+}
+
+div.gallery img:hover { transform: scale(1.1); }
+
+div.desc { padding: 15px; text-align: center; font-size: 13px; background: #fff; }
+
+/* Footer */
+.footer {
+  padding: 30px;
+  text-align: center;
+  background: #2c3e50;
+  color: white;
+  margin-top: 30px;
+  border-radius: 0 0 8px 8px;
+}
+
+/* Media Query untuk Responsif (Poin 8) */
+@media screen and (max-width: 800px) {
+  .leftcolumn, .middlecolumn, .rightcolumn {
+    width: 100%;
+    padding: 0;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .topnav a {
+    float: none;
+    width: 100%;
+    border-bottom: 1px solid #444;
+  }
+}
+
+/* CSS untuk Modal (Pop-up Gambar) */
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 2000;
+  padding-top: 100px;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.9);
+}
+
+.modal-content {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 700px;
+}
+
+#caption {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 700px;
+  text-align: center;
+  color: #ccc;
+  padding: 10px 0;
+}
+
+.close {
+  position: absolute;
+  top: 15px;
+  right: 35px;
+  color: #f1f1f1;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}

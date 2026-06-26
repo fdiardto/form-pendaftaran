@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projek - Ferdi Ardianto</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stylelayout.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>GALERI PROJEK</h1>
+        <p>Karya dan Dokumentasi</p>
+    </header>
+
+    <nav class="topnav">
+        <a href="index.html">🏠 Beranda</a>
+        <a href="profil.html">👤 Profil</a>
+        <a href="projek.html" style="background:#8e44ad; color:white;">📁 Projek</a>
+        <a href="kontak.html">📧 Kontak</a>
+    </nav>
+
+    <main class="card">
+        <h2>Koleksi Foto (Klik untuk Detail)</h2>
+        <p>Berikut adalah beberapa dokumentasi projek dan minat saya dalam fotografi.</p>
+        
+        <div class="row">
+            <div class="gallery">
+                <img src="Pemandangan Pantai.jpg" alt="matahari terbenam yang sangat indah di tepi pantai. Cahaya matahari yang berwarna kuning keemasan memantul dengan cantik di atas permukaan air laut. Di bagian pinggir pantai, terdapat gugusan batu karang yang menambah kesan alami, sementara langit di bagian atas menunjukkan gradasi warna biru yang bersih." onclick="tampilGambar(this)">
+                <div class="desc">Sunset Pantai</div>
+            </div>
+            <div class="gallery">
+                <img src="Langit.jpg" alt="pemandangan festival balon udara yang sedang berlangsung di langit yang sangat cerah. Terdapat banyak balon udara dengan berbagai motif dan warna-warna cerah seperti merah, kuning, hijau, dan ungu yang sedang terbang tinggi. Latar belakang langit biru yang bersih dengan sedikit awan tipis membuat suasana terasa sangat ceria." onclick="tampilGambar(this)">
+                <div class="desc">Festival Balon</div>
+            </div>
+            <div class="gallery">
+                <img src="Gunung.jpg" alt="panorama pegunungan rinjani yang sangat megah dan dramatis. Terlihat kawah gunung yang besar dengan tekstur tanah yang kontras. Bagian lembah di bawahnya tertutup rapat oleh kabut putih yang sangat tebal, menciptakan suasana pagi yang dingin dan sunyi. Pemandangan ini memberikan kesan alam yang luas dan luar biasa." onclick="tampilGambar(this)">
+                <div class="desc">Gunung Rinjani</div>
+            </div>
+        </div>
+    </main>
+
+    <div id="modalGambar" class="modal">
+        <span class="close" onclick="tutupModal()">&times;</span>
+        <img class="modal-content" id="imgFull">
+        <div id="captionText"></div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2026 Ferdi Ardianto - 25.12.3554</p>
+    </footer>
+
+    <script>
+        function tampilGambar(img) {
+            var modal = document.getElementById("modalGambar");
+            var modalImg = document.getElementById("imgFull");
+            var caption = document.getElementById("captionText");
+            
+            modal.style.display = "block";
+            modalImg.src = img.src;
+            caption.innerHTML = img.alt; // Mengambil deskripsi dari atribut alt
+        }
+
+        function tutupModal() {
+            document.getElementById("modalGambar").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
